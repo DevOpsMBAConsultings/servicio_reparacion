@@ -16,7 +16,7 @@ class RepairOrderImage(models.Model):
     )
     sequence = fields.Integer(default=10)
     image = fields.Binary(string='Imagen', attachment=True)
-    description = fields.Char(string='Descripción', placeholder='Descripción de la imagen...')
+    description = fields.Char(string='Descripción')
 
     @api.constrains('repair_order_id')
     def _check_max_images(self):
